@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prashant-singh-portfoloio.vercel.app">
+  <a href="https://prashant4u.in">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF6A13&center=true&vCenter=true&width=640&height=40&lines=%3E+Web+Developer+%40+Alightway+Solutions;%3E+Shipped+Nokbyte+and+JobNed+to+production;%3E+Kalpathon+hackathon+winner+(BBDU+%C3%97+IEEE);%3E+B.Tech+CSE+%40+BBDU%2C+class+of+2027" alt="Web Developer at Alightway Solutions" />
   </a>
 </p>
@@ -13,8 +13,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/prashant-singh-4u/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:singhprashant8593@gmail.com"><img src="https://img.shields.io/badge/Gmail-141414?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" /></a>
-  <a href="https://prashant-singh-portfoloio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-141414?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://prashant-singh-portfoloio.vercel.app/Prashant_Singh_Resume.pdf"><img src="https://img.shields.io/badge/Resume-141414?style=for-the-badge&logo=readdotcv&logoColor=FF6A13" alt="Resume" /></a>
+  <a href="https://prashant4u.in"><img src="https://img.shields.io/badge/Portfolio-141414?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://prashant4u.in/Prashant_Singh_Resume.pdf"><img src="https://img.shields.io/badge/Resume-141414?style=for-the-badge&logo=readdotcv&logoColor=FF6A13" alt="Resume" /></a>
 </p>
 
 <p align="center">
@@ -181,7 +181,7 @@ $ ./connect.sh --collab --freelance --hackathon-team
 <p align="center">
   <a href="https://www.linkedin.com/in/prashant-singh-4u/"><img src="https://img.shields.io/badge/LinkedIn-ff6a13?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:singhprashant8593@gmail.com"><img src="https://img.shields.io/badge/Email%20me-141414?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://prashant-singh-portfoloio.vercel.app/contact"><img src="https://img.shields.io/badge/Portfolio-ff6a13?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://prashant4u.in/contact"><img src="https://img.shields.io/badge/Portfolio-ff6a13?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center"><sub>If something here sparked an idea, drop a ⭐ on a repo on your way out.</sub></p>
