@@ -70,19 +70,19 @@
 <h3 align="center">░▒▓ 02 · TOOLKIT ▓▒░</h3>
 
 <p align="center">
-  <sub><code>// languages</code></sub><br />
+  <code>// languages</code><br />
   <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,php,html,css&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++, PHP, HTML, CSS" />
 </p>
 <p align="center">
-  <sub><code>// frameworks</code></sub><br />
+  <code>// frameworks</code><br />
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,astro,django,tailwind&theme=dark" alt="React, Node.js, Express, Astro, Django, Tailwind CSS" />
 </p>
 <p align="center">
-  <sub><code>// databases</code></sub><br />
+  <code>// databases</code><br />
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,firebase&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB, Firebase" />
 </p>
 <p align="center">
-  <sub><code>// cloud &amp; tools</code></sub><br />
+  <code>// cloud &amp; tools</code><br />
   <img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,git,github,docker,postman,vscode&theme=dark" alt="Cloudflare, Workers, Vercel, Git, GitHub, Docker, Postman, VS Code" />
 </p>
 
@@ -149,8 +149,8 @@
 <h3 align="center">░▒▓ 05 · STATS ▓▒░</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PrashantSingh4u&show_icons=true&rank_icon=github&bg_color=141414&title_color=ff6a13&icon_color=ff6a13&text_color=e6e6e6&ring_color=ff6a13&border_color=2a2a2a" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrashantSingh4u&layout=compact&langs_count=8&bg_color=141414&title_color=ff6a13&text_color=e6e6e6&border_color=2a2a2a" alt="Most used languages" />
+  <img height="195" src="https://github-readme-stats.vercel.app/api?username=PrashantSingh4u&show_icons=true&rank_icon=github&bg_color=141414&title_color=ff6a13&icon_color=ff6a13&text_color=e6e6e6&ring_color=ff6a13&border_color=2a2a2a" alt="GitHub stats" />
+  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrashantSingh4u&layout=donut&langs_count=8&bg_color=141414&title_color=ff6a13&text_color=e6e6e6&border_color=2a2a2a" alt="Most used languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=PrashantSingh4u&background=141414&border=2a2a2a&stroke=2a2a2a&ring=ff6a13&fire=ff6a13&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff6a13&sideLabels=bdbdbd&dates=8a8a8a" alt="GitHub streak" />
